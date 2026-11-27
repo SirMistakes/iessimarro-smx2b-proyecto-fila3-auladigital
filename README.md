@@ -5,6 +5,6 @@ ordenadores, armario rack con switch y router, rosetas RJ 45 a la pared para una
 área local con intercomunicación entre el alumnado y el profesorado, salida a Internet,
 pizarra digital e impresora de red.
 ## Miembros del grupo
-- AlumnoA - Coordinación y presupuestos.
-- AlumnoB - Instalación física y red.
-- AlumnoC - Sistemas, servicios y documentación. 
+- David - Coordinación y presupuestos.
+- Jose - Instalación física y red.
+- Jose - Sistemas, servicios y documentación. 
