@@ -33,5 +33,3 @@ Verification: El archivo contiene tanto la parte inicial del paso 10.1 como todo
 - Cableado estructurado Cat 6 y rosetas RJ45 en las áreas de trabajo.
 - Servidor con Ubuntu Server, pizarra digital e impresora de red configurados.
 
-## Limitaciones
-- *(Añade aquí las restricciones de presupuesto, plazos o espacio físico del Anexo A)*
